@@ -10,4 +10,4 @@ dependencies:
   - ipykernel
   - pip
   - pip:
-      - gvxr==2.1.0
+      - gvxr==2.1.1
